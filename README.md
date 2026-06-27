@@ -9,9 +9,9 @@
 ## วัตถุประสงค์ของงาน
 
 -   ตรวจสอบและใช้ Node.js, npm, Visual Studio Code และ Git จาก Terminal ได้
-    สร้างโครงงาน JavaScript ขนาดย่อม พร้อม package.json และ npm script
-    รันโปรแกรม Node.js ที่แสดงชื่อ รหัสนักศึกษา OS และ Node.js version ได้
-    สร้าง GitHub repository, commit, push และจัดทำ README เพื่อเป็นหลักฐานการเรียนรู้ได้
+-   สร้างโครงงาน JavaScript ขนาดย่อม พร้อม package.json และ npm script
+-   รันโปรแกรม Node.js ที่แสดงชื่อ รหัสนักศึกษา OS และ Node.js version ได้
+-   สร้าง GitHub repository, commit, push และจัดทำ README เพื่อเป็นหลักฐานการเรียนรู้ได้
 
 ## เครื่องมือที่ใช้
 
@@ -19,23 +19,23 @@
 
 ## วิธีติดตั้งและรัน
 
-mkdir -p ~/workspace/engse203
-cd ~/workspace/engse203
-mkdir engse203-lab01
-cd engse203-lab01
-npm init -y
-mkdir src
-code .
-npm run start
-git config --global user.name "ชื่อภาษาอังกฤษของนักศึกษา"
-git config --global user.email "อีเมลที่ใช้กับ GitHub"
+- mkdir -p ~/workspace/engse203,
+- cd ~/workspace/engse203,
+- mkdir engse203-lab01,
+- cd engse203-lab01,
+- npm init -y,
+- mkdir src,
+- code .,
+- npm run start,    
+- git config --globa   l user.name "ชื่อภาษาอังกฤษของนักศึกษา",
+- git config --global user.email "อีเมลที่ใช้กับ GitHub",
 
-git init
-git add .
-git commit -m "feat: initialize ENGSE203 Lab 1"
-git branch -M main
-git remote add origin git@github.com:<github-username>/engse203-lab01-<student-id>.git
-git push -u origin main
+- git init,
+- git add .,
+- git commit -m "feat: initialize ENGSE203 Lab 1",
+- git branch -M main,
+- git remote add origin git@github.com:<github-username>/engse203-lab01-<student-id>.git,
+- git push -u origin main,
 
 
 ```
